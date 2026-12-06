@@ -13,7 +13,7 @@
 | # | Avatar | Contributor | Commits | Lines Added | Lines Deleted |
 |:-:|:------:|-------------|:-------:|:-----------:|:-------------:|
 | 🥇 1 | <img src="https://github.com/ashavijit.png" width="40" style="border-radius:50%"> | **[@ashavijit](https://github.com/ashavijit)** | 71 | +14489 | -2027 |
-| 🥈 2 | <img src="https://github.com/github-actions[bot].png" width="40" style="border-radius:50%"> | **[@github-actions[bot]](https://github.com/github-actions[bot])** | 55 | +0 | -0 |
+| 🥈 2 | <img src="https://github.com/github-actions[bot].png" width="40" style="border-radius:50%"> | **[@github-actions[bot]](https://github.com/github-actions[bot])** | 56 | +0 | -0 |
 | 🥉 3 | <img src="https://github.com/avijit-sen.png" width="40" style="border-radius:50%"> | **[@avijit-sen](https://github.com/avijit-sen)** | 4 | +4 | -2 |
 
 ---
@@ -27,7 +27,7 @@
 pie showData
     title Commits Distribution
     "ashavijit" : 71
-    "github-actions[bot]" : 55
+    "github-actions[bot]" : 56
     "Avijit Sen" : 4
 ```
 
@@ -39,6 +39,7 @@ pie showData
 
 | Date | Author | Commit | Message |
 |:----:|--------|:------:|---------|
+| `2026-11-29` | github-actions[bot] | [`23b0a47`](../../commit/23b0a473fa5df290ca96e5f725f1a783315b4dc1) | docs: update contributors |
 | `2026-11-22` | github-actions[bot] | [`24bc300`](../../commit/24bc30035a20734d3cffb2d3783bc2f0eaef6a32) | docs: update contributors |
 | `2026-11-15` | github-actions[bot] | [`03074a6`](../../commit/03074a6d29d9dcfd0636742e9d0cebd3621657ea) | docs: update contributors |
 | `2026-11-08` | github-actions[bot] | [`7c25d00`](../../commit/7c25d002fde85c5208b23b069501863d599eb85f) | docs: update contributors |
@@ -53,7 +54,6 @@ pie showData
 | `2026-09-06` | github-actions[bot] | [`c289225`](../../commit/c289225410761897db555a66e378b4215cdac8a4) | docs: update contributors |
 | `2026-08-30` | github-actions[bot] | [`77dcf2d`](../../commit/77dcf2d4c8656d68cceb917077205c052b0741a0) | docs: update contributors |
 | `2026-08-23` | github-actions[bot] | [`da76794`](../../commit/da76794dd1f28edf449a4eb471c859de9961be43) | docs: update contributors |
-| `2026-08-16` | github-actions[bot] | [`72eb3a6`](../../commit/72eb3a6913430fac9fbe174da241cdec92ae29d7) | docs: update contributors |
 ---
 
 ### Commit Timeline
@@ -62,7 +62,6 @@ pie showData
 %%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#6366f1'}}}%%
 timeline
     title Recent Development Activity
-    2026-09-20 : 1 commits
     2026-09-27 : 1 commits
     2026-10-04 : 1 commits
     2026-10-11 : 1 commits
@@ -72,6 +71,7 @@ timeline
     2026-11-08 : 1 commits
     2026-11-15 : 1 commits
     2026-11-22 : 1 commits
+    2026-11-29 : 1 commits
 ```
 
 ---
@@ -89,4 +89,4 @@ Check out our [Contributing Guide](CONTRIBUTING.md) to get started!
 
 ---
 
-*Auto-generated on 2026-11-29 04:30 UTC*
+*Auto-generated on 2026-12-06 04:45 UTC*
